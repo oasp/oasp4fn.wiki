@@ -1,1 +1,3 @@
 * link:Home[Home]
+* link:Introduction[Introduction]
+* link:Installation[Installation]
