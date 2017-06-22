@@ -1,3 +1,6 @@
+:toc: macro
+toc::[]
+
 = Installation
 
 == Requirements
@@ -30,13 +33,13 @@ $ yarn add @oasp/oasp4fn
 
 == Import and use the library in your code
 
-After installing OASP4Fn, to import the package in the source code the following line must be added in the **imports section**:
+After installing OASP4Fn, to import the package in the source code the following _import_ line must be added in the **imports section**:
 
 [source, typescript]
 ----
 import oasp4fn from '@oasp/oasp4fn';
 
-// oasp4fn will be already available in the code
+// Then, oasp4fn will be already available in the code
 
 oasp4fn.setDB(dynamo, {endpoint: 'https://...'});
 oasp4fn.setStorage(s3);
