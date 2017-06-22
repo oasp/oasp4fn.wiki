@@ -4,11 +4,11 @@
 
 In order to develop, build, test and deploy Serverless applications with OASP4Fn it is necessary to install globally the following packages:
 
-* **TypeScript** for TypeScript development.
-* **ts-node** to run locally TypeScript applications transpiling in runtime. 
-* **mocha** as the testing framework.
-* **serverless** to use the Serverless framework. 
-* **nodemon** to run and monitor changes in the development environment.
+* link:https://www.typescriptlang.org/[**typescript**].
+* link:https://github.com/TypeStrong/ts-node[**ts-node**] is a TypeScript execution environment to run TypeScript applications locally. 
+* link:https://mochajs.org/[**mocha**] is the testing framework.
+* link:https://serverless.com/[**serverless**] to use the Serverless framework. 
+* link:https://github.com/remy/nodemon[**nodemon**] to run, monitor changes and restart automatically the node server in the development environment.
 
 To install them run in a terminal: 
 
