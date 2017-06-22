@@ -1,3 +1,4 @@
 = OASP4Fn Wiki Contents
 
 * link:Introduction[Introduction]
+* link:Installation[Installation]

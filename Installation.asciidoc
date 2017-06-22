@@ -1,0 +1,49 @@
+= Installation
+
+== Requirements
+
+In order to develop, build, test and deploy Serverless applications with OASP4Fn it is necessary to install globally the following packages:
+
+* **TypeScript** for TypeScript development.
+* **ts-node** to run locally TypeScript applications transpiling in runtime. 
+* **mocha** as the testing framework.
+* **serverless** to use the Serverless framework. 
+* **nodemon** to run and monitor changes in the development environment.
+
+To install them run in a terminal: 
+
+[source, bash]
+----
+$ npm install -g typescript ts-node mocha serverless nodemon
+----
+
+== OASP4Fn installation
+
+OASP4Fn is distributed as a **npm package** that anyone can install in a node.js application, executing in a terminal the following command:
+
+[source, bash]
+----
+$ npm install @oasp/oasp4fn
+# or if you have yarn installed
+$ yarn add @oasp/oasp4fn
+----
+
+== Import and use the library in your code
+
+After installing OASP4Fn, to import the package in the source code the following line must be added in the **imports section**:
+
+[source, typescript]
+----
+import oasp4fn from '@oasp/oasp4fn';
+
+// oasp4fn will be already available in the code
+
+oasp4fn.setDB(dynamo, {endpoint: 'https://...'});
+oasp4fn.setStorage(s3);
+
+oasp4fn.config({path: 'getItem/{id}'});
+
+//...
+----
+
+
