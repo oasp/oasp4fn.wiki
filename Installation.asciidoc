@@ -26,7 +26,8 @@ OASP4Fn is distributed as a **npm package** that anyone can install in a node.js
 
 [source, bash]
 ----
-$ npm install @oasp/oasp4fn
+$ npm install @oasp/oasp4fn --save 
+# in npm 5 --save flag is not necessary
 # or if you have yarn installed
 $ yarn add @oasp/oasp4fn
 ----
