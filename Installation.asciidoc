@@ -10,19 +10,20 @@ In order to develop, build, test and deploy Serverless applications with OASP4Fn
 * link:https://www.typescriptlang.org/[**typescript**] as it is the programming language supported.
 * link:https://github.com/TypeStrong/ts-node[**ts-node**] is a TypeScript execution environment to run TypeScript applications locally. 
 * link:https://mochajs.org/[**mocha**] is the testing framework.
-* link:https://serverless.com/[**serverless**] to use the Serverless framework. 
 * link:https://github.com/remy/nodemon[**nodemon**] to run, monitor changes and restart automatically the node server in the development environment.
+* link:https://serverless.com/[**serverless**] to use the Serverless framework. 
+* link:https://github.com/oasp/oasp4fn[**@oasp/oasp4fn**] to make the commands **oasp4fn** and its shortcut **fun** globally available. 
 
 To install them run in a terminal: 
 
 [source, bash]
 ----
-$ npm install -g typescript ts-node mocha serverless nodemon
+$ npm install -g typescript ts-node mocha nodemon serverless @oasp/oasp4fn
 ----
 
 == OASP4Fn installation
 
-OASP4Fn is distributed as a **npm package** that anyone can install in a node.js application, executing in a terminal the following command:
+OASP4Fn is distributed as a **npm package**, so anyone can install it in a node.js application, executing in a terminal the following command:
 
 [source, bash]
 ----

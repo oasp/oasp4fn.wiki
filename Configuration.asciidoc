@@ -1,0 +1,6 @@
+:toc: macro
+toc::[]
+
+= Application configuration
+
+Furthermore of the specified before, in the file **oasp4fn.config.js**, it is specified the configuration of the events, deployment information and the runtime environment in which the handlers will run.

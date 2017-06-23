@@ -1,3 +1,5 @@
-* link:Home[Home]
-* link:Introduction[Introduction]
-* link:Installation[Installation]
+* link:Home[Contents]
+** link:Introduction[Introduction]
+** link:Installation[Installation]
+** link:Structure[Application Structure]
+** link:Configuration[Application Configuration]
