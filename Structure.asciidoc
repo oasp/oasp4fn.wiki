@@ -3,7 +3,7 @@ toc::[]
 
 = Application structure
 
-OASP4Fn provide **Infraestructure as Code**. For that reason, the service made with OASP4Fn must follow a **specified folder structure**, that along with a configuration file will allow the user to avoid having to configure the service manually. 
+OASP4Fn provides **Infraestructure as Code**. For that reason, the service made with OASP4Fn must follow a **specified folder structure**, that along with a configuration file will allow the user to avoid having to configure the service manually. 
 
 ----
 /handlers
