@@ -25,7 +25,7 @@ Besides the automatic horizontal scaling, the biggest benefit is that **you only
 
 It solves common and inefficient situations like **occasional requests**, where an application with a few small requests per minute makes the CPU idle most of time, or like **inconsistent traffic** where the traffic profile of an application is very _speaky_. For example:
 
-image::images/1.Introduction/inconsistent-traffic-pattern.png[, link="images/1.Introduction/inconsistent-traffic-pattern.png"]
+image::images/Introduction/inconsistent-traffic-pattern.png[, link="images/Introduction/inconsistent-traffic-pattern.png"]
 
 
 In a traditional environment you may need to increase your total hardware capability by a factor of 10 to handle the spikes, even though they only account for less than 4% of total machine uptime.
@@ -34,11 +34,11 @@ In a traditional environment you may need to increase your total hardware capabi
 
 The following picture shows what OASP4Fn offers in order to facilitate Serverless development.
 
-image::images/1.Introduction/oasp4fn_adds.PNG[, link="images/1.Introduction/oasp4fn_adds.PNG"]
+image::images/Introduction/oasp4fn_adds.PNG[, link="images/Introduction/oasp4fn_adds.PNG"]
 
 Currently, the **OASP4Fn architecture** defines a series of adapters to help developers to build applications and make use of different cloud providers. 
 
-image::images/1.Introduction/oasp4fn_available.PNG[, link="images/1.Introduction/oasp4fn_available.PNG"]
+image::images/Introduction/oasp4fn_available.PNG[, link="images/Introduction/oasp4fn_available.PNG"]
 
 === TypeScript
 
