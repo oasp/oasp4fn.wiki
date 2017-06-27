@@ -4,4 +4,5 @@
 * link:Installation[Installation]
 * link:Structure[Application Structure]
 * link:Configuration[Application Configuration]
+* link:Testing[Application Testing]
 * link:Deployment[Application Deployment]
