@@ -18,14 +18,7 @@ When the deployment is finished with no errors, the user will receive the result
 
 image::images/Deployment/sls_deploy.PNG[, link="images/Deployment/sls_deploy.PNG"]
 
-In the case that there are a lot of handlers to deploy, and one handler is changed, it is not necessary to deploy again all the handlers, only the modified one using this command:
-
-[source, bash]
-----
-sls deploy function -f <your_function_name>
-----
-
 [NOTE]
 ====
-For more information about the deployment process visit the https://serverless.com/framework/docs/providers/aws/cli-reference/deploy/[serverless documentation].
+For more information about the deployment process visit the https://serverless.com/framework/docs/providers/aws/cli-reference/deploy/[serverless documentation], but be aware that OASP4Fn doesn't support the deployment of a single function..
 ====
