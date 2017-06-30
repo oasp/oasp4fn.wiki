@@ -15,7 +15,7 @@ module.exports = {
 }
 ====
 
-There you can insert the properties in a json style format. You can check all the applicable properties at [official reference](https://serverless.com/framework/docs/providers/aws/guide/serverless.yml/), all of those can be defined normally except in two special cases:
+There you can insert the properties in a json style format. You can check all the applicable properties at the https://serverless.com/framework/docs/providers/aws/guide/serverless.yml/[official reference] , all of those can be defined normally except in two special cases:
 
 1. Provider property:
     Inside this property are specified the provider and all the relative properties of the associated service which is going to run the functions, but you can only provide the name of the provider, and all the default properties will be added by OASP4Fn in the final _serverless.yml_:
