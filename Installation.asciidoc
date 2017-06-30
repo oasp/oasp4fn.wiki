@@ -40,6 +40,8 @@ After installing OASP4Fn, to import the package in the source code the following
 [source, typescript]
 ----
 import oasp4fn from '@oasp/oasp4fn';
+import s3 from '@oasp/oasp4fn/dist/adapters/fn-s3';
+import dynamo from '@oasp/oasp4fn/dist/adapters/fn-dynamo';
 
 // Then, oasp4fn will be already available in the code
 
