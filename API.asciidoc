@@ -1,0 +1,9 @@
+:toc: macro
+toc::[]
+
+= Application Program Interface
+OASP4Fn provides a friendly api, that along with link:Adapters[adapters] and a sugar kind syntax, allows the user make queries to make use of different kind of cloud services.
+
+
+
+
