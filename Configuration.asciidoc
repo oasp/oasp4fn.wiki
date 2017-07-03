@@ -8,12 +8,12 @@ Furthermore of the specified before, in the file **oasp4fn.config.js**, it is sp
 == File structure
 The file will contain an javascript exported object, which will contain specific properties of the future generated _serverless.yml_:
 
-[source, typescript]
-====
+[source, javascript]
+----
 module.exports = {
    // Serverless properties 
 }
-====
+----
 
 There you can insert the properties in a json style format. You can check all the applicable properties at the https://serverless.com/framework/docs/providers/aws/guide/serverless.yml/[official reference] , all of those can be defined normally except in two special cases:
 
