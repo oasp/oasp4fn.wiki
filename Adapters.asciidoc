@@ -9,6 +9,7 @@ The adapters are grouped depending in which kind of service is adapted. In this 
 
 === Data Base adapters
 This type of adapter will let the user connect to a data base service, retrieve items, delete and insert them.
+See https://htmlpreview.github.io/?https://raw.githubusercontent.com/oasp/oasp4fn/develop/doc/interfaces/_index_d_.fndbservice.html[Interface FnDBService].
 
 * List of data base adapters:
     - *dynamo*:
@@ -17,6 +18,7 @@ This type of adapter will let the user connect to a data base service, retrieve 
 
 === Storage adapters
 This type of adapter will let the user connect to a storage service, download objects and delete them as binary data.
+See https://htmlpreview.github.io/?https://raw.githubusercontent.com/oasp/oasp4fn/develop/doc/interfaces/_index_d_.fnstorageservice.html[Interface FnStorageService].
 
 * List of storage adapters:
     - *s3*:
@@ -25,6 +27,7 @@ This type of adapter will let the user connect to a storage service, download ob
 
 === Authorization adapters
 This type of adapter will let the user connect to a authorization service to retrieve the corresponding tokens of a user.
+See https://htmlpreview.github.io/?https://raw.githubusercontent.com/oasp/oasp4fn/develop/doc/interfaces/_index_d_.fnauthservice.html[Interface FnAuthService]
 
 * List of data base adapters:
     - *cognito*:
