@@ -27,13 +27,13 @@ oasp4fn [provider] [options]
 And the supported options are:
 
 [width="50%", options="header"]
-|===========================================================================
+|=====================================================
 | argument | alias | description
 | --options | -o | file with the options for the yml generation
 | --path | -p | directory where the handlers are stored (handlers by default)
 | --express | -e | generates an express app.ts file, for testing purposes
 | --help | -h | display the help
-|============================================================================
+|=====================================================
 
 As you can see above, you can check the options by passing the `--help` flag:
 
