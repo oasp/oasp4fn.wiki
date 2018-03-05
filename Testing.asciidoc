@@ -86,8 +86,8 @@ describe('register', () => {
                 expect(res).to.be.an('object').that.contains.all.keys('code', 'dateAndTime');
                 done();
             }
-            catch(err){
-                done(err);
+            catch(error){
+                done(error);
             }
         })
     });
@@ -101,12 +101,8 @@ As test data is inserted into our database, it must be erased after executing th
 [source, typescript]
 ----
 after(async () => {
-    try {
-        if(code)
-            await oasp4fn.delete('Queue', code).promise();
-    } catch (error) {
-        return Promise.reject(error);
-    }
+    if(code)
+        await oasp4fn.delete('Queue', code).promise();
 });
 ----
 
@@ -150,8 +146,8 @@ describe('register', () => {
                 code = res.code;
                 done();
             }
-            catch(err){
-                done(err);
+            catch(error){
+                done(error);
             }
         })
     });
@@ -171,24 +167,35 @@ describe('search', () => {
                 })
                 done();
             }
-            catch(err){
-                done(err);
+            catch(error){
+                done(error);
             }
         })
     });
 });
 
 after(async () => {
-    try {
-        if(code)
-            await oasp4fn.delete('Queue', code).promise();
-    } catch (error) {
-        return Promise.reject(error);
-    }
+    if(code)
+        await oasp4fn.delete('Queue', code).promise();
 });
 ----
 
 And a successfull output would look like this:
 
 image::images/Testing/yarn_test2.PNG[, link="images/Testing/yarn_test2.PNG"]
+
+== Local Testing In Deep
+
+In this simple example exposed before, we are only using a data base service, but what happen if we want to test another cloud service?, then there are some solutions dependent on which provider we are using.
+
+=== AWS
+
+For the Amazon Web Services, there is a docker based local environment called https://github.com/localstack/localstack[localstack], which let us simulate locally the principal aws services. To set up the environement, only follow the steps described on the link specified before, but, as a Windows 10 user, I experienced some problems executing _localstack_ using the recomended way, so I recomend using the _git clone/docker_ compose method (supposing that you have docker properly installed and runnig):
+
+[source, bash]
+----
+git clone https://github.com/localstack/localstack.git
+cd localstack
+docker-compose up
+----
 

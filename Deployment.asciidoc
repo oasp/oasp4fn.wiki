@@ -20,5 +20,10 @@ image::images/Deployment/sls_deploy.PNG[, link="images/Deployment/sls_deploy.PNG
 
 [NOTE]
 ====
-For more information about the deployment process visit the https://serverless.com/framework/docs/providers/aws/cli-reference/deploy/[serverless documentation], but be aware that OASP4Fn doesn't support the deployment of a single function..
+For more information about the deployment process visit the https://serverless.com/framework/docs/providers/aws/cli-reference/deploy/[serverless documentation], but be aware that OASP4Fn doesn't support the deployment of a single function.
+====
+
+[NOTE]
+====
+If you are developing for deploy your service in aws, and you are using _localstack_ as described in the link:Testing[Testing] section, it's worth mentioning that, at the moment of writing this lines, _localstack_ https://github.com/temyers/serverless-localstack/issues/13[doesn't support] the deployment locally through _Serverless_.
 ====
